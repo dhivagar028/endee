@@ -107,6 +107,7 @@ Current developer entry points:
 - [Sparse Search](./docs/sparse.md)
 - [Filtering](./docs/filter.md)
 - [Backups](./docs/backup-system.md)
+- [Agent Service](./agent_service/README.md)
 
 ## Community and Contact
 
